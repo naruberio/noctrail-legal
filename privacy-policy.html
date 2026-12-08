@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Noctrail Privacy Policy</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="alternate" hreflang="ja" href="privacy-policy-ja.html">
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="index.html">Noctrail</a>
+    <span><a href="privacy-policy-ja.html" lang="ja" hreflang="ja">日本語</a> · <a href="terms.html">Terms</a> · <a href="support.html">Support</a></span>
+  </header>
+
+  <h1>Privacy Policy</h1>
+  <p class="dated">In effect from 8 December 2026</p>
+
+  <p>Noctrail is an iPhone app that you leave by the bed overnight. In snore mode it keeps the moments when you
+  snore or talk in your sleep; in noise mode it keeps the sounds that reach your room from outside, such as
+  footsteps or doors. Naruberio LLC (<span lang="ja">合同会社ナルベリオ</span>), the company that makes Noctrail,
+  wrote this page to answer the questions people tend to have before they let an app listen to their bedroom.</p>
+
+  <div class="short">
+    <p><strong>The short version:</strong> Noctrail has no account, no advertising and no analytics,
+    and the app does not send your recordings, transcripts or anything else to Naruberio or to any third party. Your
+    recordings stay in Noctrail's own storage on your iPhone, from where iOS may copy them into your own device
+    backup, and they go elsewhere only when you share them yourself.</p>
+  </div>
+
+  <h2 id="kept">What does Noctrail keep, and where?</h2>
+  <p>Everything below is written into Noctrail's own folder on your iPhone. Other apps cannot open that folder.</p>
+  <table>
+    <thead>
+      <tr><th>What</th><th>Why it is kept</th><th>How it can leave the iPhone</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td data-label="What">Short audio clips</td>
+        <td data-label="Why">Noctrail saves only the stretches where the sound rose above its threshold, plus a few
+        seconds either side, so you can play them in the morning. Silence is not saved.</td>
+        <td data-label="Leaves">When you share a clip, or in your device backup (see below)</td>
+      </tr>
+      <tr>
+        <td data-label="What">A loudness line</td>
+        <td data-label="Why">One number per second for the whole session, used to draw the timeline. It holds no
+        sound.</td>
+        <td data-label="Leaves">Inside a PDF you choose to share, or in your device backup</td>
+      </tr>
+      <tr>
+        <td data-label="What">Sound types</td>
+        <td data-label="Why">A label for each clip (snoring, sleep talking, footsteps, music, and so on), worked out by
+        a sound classifier that is part of iOS and runs on the iPhone.</td>
+        <td data-label="Leaves">Inside a PDF you choose to share, or in your device backup</td>
+      </tr>
+      <tr>
+        <td data-label="What">Sleep-talk text</td>
+        <td data-label="Why">Words heard in sleep-talk clips, turned into text by iOS speech recognition set to work on
+        the iPhone only.</td>
+        <td data-label="Leaves">In your device backup only</td>
+      </tr>
+      <tr>
+        <td data-label="What">Your own notes</td>
+        <td data-label="Why">Tags such as “Late dinner”, favourites, clips you excluded or corrected, and your
+        settings.</td>
+        <td data-label="Leaves">Inside a PDF you choose to share, or in your device backup</td>
+      </tr>
+    </tbody>
+  </table>
+  <p>The date, time and time zone of each session are stored with it so that the timeline and the PDF keep showing
+  the local time of the night it was made, even if you later change time zone. Noctrail does not use your
+  location.</p>
+
+  <h2 id="sent">Does Noctrail send anything to Naruberio or to anyone else?</h2>
+  <p>No. Noctrail contains no code that talks to a server of ours, because we do not run one for it. There is no
+  sign-in, no advertising, no code from analytics or crash-reporting companies, and no tracking, so iOS never asks you about
+  tracking on Noctrail's behalf. Its App Store privacy label reads “Data Not Collected”.</p>
+  <p>Apple asks apps to give a reason for certain system features they use. Noctrail's reasons are all about the
+  iPhone itself: for example, it checks free storage when you start and every minute while recording, and stops
+  cleanly if space runs low.</p>
+  <p>The links in Noctrail's settings open this page, the terms and the support page so you can read them.
+  Loading one of these pages works like visiting any website, and Noctrail adds nothing about you or your
+  recordings to it.</p>
+
+  <h2 id="prompts">Why does iOS ask me three questions?</h2>
+  <h3>Microphone</h3>
+  <p>Noctrail cannot record without it. The microphone is on only while a session you started is running, and
+  the iPhone shows its microphone indicator the whole time. Once recording, Noctrail saves audio only when the
+  sound goes over the threshold. Stopping the session turns the microphone off.</p>
+  <p>Some stretches of a session save no audio at all, while the microphone stays on so that the session keeps
+  running:</p>
+  <ul>
+    <li>During the optional start delay in snore mode, Noctrail only measures how loud the room usually is, so that
+    its threshold is ready when recording begins.</li>
+    <li>In noise mode, outside the time windows you chose, Noctrail saves nothing. If the app is open, it only shows
+    the current sound level on the screen. Each window begins by the clock, not by a sound.</li>
+    <li>While you play a clip back during a session, recording pauses so that Noctrail does not record its own
+    playback, and resumes a second after the playback ends.</li>
+  </ul>
+  <h3>Speech recognition</h3>
+  <p>iOS asks this the first time Noctrail tries to turn sleep talk into text. Noctrail asks iOS to do that work on
+  the iPhone only. If your iPhone cannot handle your language that way, Noctrail leaves those clips as audio
+  rather than send them anywhere. If you say no, recording works exactly the same.</p>
+  <h3>Notifications</h3>
+  <p>Noctrail uses them for one thing: a silent alert on the iPhone if a session stops by itself, for example
+  because a phone call did not let it resume, storage ran low, or an error occurred. The alert is created on the
+  iPhone; there is no push service behind it. If you say no, recording works exactly the same.</p>
+  <p>You can change any of these answers later in the iPhone's Settings app.</p>
+
+  <h2 id="reach">Who else could hear my recordings?</h2>
+  <h3>Your device backup</h3>
+  <p>Like most apps, Noctrail leaves its files in the place iOS includes in iCloud Backup and in backups made on a
+  computer. We chose not to switch that off, so that your recordings can move with you when you change
+  phones. The backup is made by iOS into your own Apple Account or computer, under Apple's terms; Naruberio has no
+  access to it. If you would rather keep Noctrail's recordings out of iCloud, turn Noctrail off in the list of
+  apps that iCloud Backup includes (in Settings, under your name, then iCloud), or delete the recordings you do
+  not want kept.</p>
+  <h3>Things you share</h3>
+  <p>You can send a clip as an audio file, or a noise-mode PDF with chosen clips, through the iOS share sheet.
+  From then on, the copy is held by whatever app, service or person you picked, under their own rules.</p>
+  <h3>People near you</h3>
+  <p>A bedside microphone can pick up a partner, a family member or a neighbour. Please think about them before
+  you keep or play recordings to others, and follow the rules where you live. Any clip can be deleted on its
+  own.</p>
+
+  <h2 id="erase">How do I delete things?</h2>
+  <ul>
+    <li><strong>One clip:</strong> delete it from the night's list of clips. Noctrail asks first, and a deleted clip
+    cannot be brought back. Its text, if any, goes with it.</li>
+    <li><strong>A whole night or noise session:</strong> delete it from the list of records, again after a
+    confirmation.</li>
+    <li><strong>When you reach your storage limit:</strong> Noctrail never removes anything silently. When its audio
+    passes the limit you set, it shows which older clips' audio it would remove (never favourites) and waits for
+    your yes. Only the audio goes: the timeline, the sound types and any text stay, and those clips are marked as
+    having no audio.</li>
+    <li><strong>Everything:</strong> deleting the app removes all of Noctrail's files from the iPhone. Copies inside
+    device backups made earlier remain until those backups are replaced or deleted.</li>
+  </ul>
+
+  <h2 id="purchase">What happens when I buy Noctrail?</h2>
+  <p>Noctrail is paid for once, on the App Store, and has nothing to buy inside it. Apple takes the payment; we never
+  see your card or your Apple Account. Apple gives developers sales totals, and, if you have chosen in iOS to
+  share analytics with app developers, crash reports and usage figures that do not tell us who you are. Those come
+  from Apple, not from Noctrail, and are covered by
+  <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a>.</p>
+
+  <h2 id="kids">Is Noctrail meant for children?</h2>
+  <p>No, it is made for adults. And since Noctrail sends nothing to us, it has no way to collect personal information from anyone, children included.</p>
+
+  <h2 id="rights">What about my rights under privacy laws?</h2>
+  <p>Japan's Act on the Protection of Personal Information, the GDPR in the EU and the UK, California's consumer
+  privacy law and similar laws let you ask a company to show, correct, transfer or erase information it holds about you.
+  Through the app, we hold none, so there is nothing to look up. Noctrail's records sit on your iPhone, and you
+  can delete them there yourself.</p>
+  <p>If you email us, we keep your message and address only to deal with it, and we will show, correct or delete
+  them when you ask. Our mailbox is a Gmail account, so messages are also stored by Google under
+  <a href="https://policies.google.com/privacy">Google's privacy policy</a>.</p>
+
+  <h2 id="changes">Will this page change?</h2>
+  <p>If Noctrail or the law changes, so may this page. The date at the top will move, and anything that changes
+  what is kept or where it goes will be called out here.</p>
+
+  <h2 id="contact">Who do I contact?</h2>
+  <p>Naruberio LLC (<span lang="ja">合同会社ナルベリオ</span>):
+  <a href="mailto:konpei.work@gmail.com">konpei.work@gmail.com</a></p>
+
+  <footer>Noctrail · Naruberio LLC · <a href="index.html">All pages</a></footer>
+</body>
+</html>
