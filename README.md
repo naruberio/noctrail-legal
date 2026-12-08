@@ -11,7 +11,7 @@
 ## 概要
 
 iPhone アプリ「Noctrail」（枕元でいびき・寝言と近隣の騒音を記録する。買い切り）のプライバシーポリシー・利用規約・サポートを、
-GitHub Pages で公開するためのリポジトリ。Jira: **KAN-1277**。
+GitHub Pages で公開するためのリポジトリ。
 
 アプリ本体のリポジトリ: `naruberio/noctrail-app`（private）。判断の記録は本体の `docs/decisions.md`。
 
