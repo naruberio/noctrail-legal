@@ -84,9 +84,12 @@
 
   <h2 id="prompts">Why does iOS ask me three questions?</h2>
   <h3>Microphone</h3>
-  <p>Noctrail cannot record without it. The microphone is on only while a session you started is running, and
-  the iPhone shows its microphone indicator the whole time. Once recording, Noctrail saves audio only when the
+  <p>Noctrail cannot record without it. The microphone is on only while a session you started is running or
+  while you check the sensitivity in Settings, and the iPhone shows its microphone indicator the whole time. Once recording, Noctrail saves audio only when the
   sound goes over the threshold. Stopping the session turns the microphone off.</p>
+  <p>If you check the sensitivity in Settings while no session is running, Noctrail measures how loud the sound
+  is, without recording, so that you can see it next to the threshold. It saves no audio and nothing else, and it
+  stops as soon as you leave Settings or switch to another app.</p>
   <p>Some stretches of a session save no audio at all, while the microphone stays on so that the session keeps
   running:</p>
   <ul>
